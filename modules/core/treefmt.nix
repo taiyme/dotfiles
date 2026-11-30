@@ -21,6 +21,7 @@
 
         settings.formatter = {
           shfmt.options = [
+            "-i=2"
             "--space-redirects"
             "--binary-next-line"
             "--case-indent"
