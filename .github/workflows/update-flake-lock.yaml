@@ -20,7 +20,7 @@ jobs:
     environment: production
     steps:
       - name: Create GitHub App Token
-        uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        uses: actions/create-github-app-token@v3.2.0
         id: app-token
         with:
           client-id: ${{ secrets.APP_CLIENT_ID }}
@@ -42,14 +42,14 @@ jobs:
           echo "email=${app_email}" >> "$GITHUB_OUTPUT"
 
       - name: Checkout
-        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        uses: actions/checkout@v7.0.0
         with:
           token: ${{ steps.app-token.outputs.token }}
           persist-credentials: false
           fetch-depth: 1
 
       - name: Install Determinate Nix
-        uses: DeterminateSystems/determinate-nix-action@2a0be2498974c2b6327e19780488744384637d88 # v3.21.7
+        uses: DeterminateSystems/determinate-nix-action@v3.21.7
         with:
           github-token: ${{ steps.app-token.outputs.token }}
           extra-conf: |
@@ -80,7 +80,7 @@ jobs:
           echo "trigger-label=${trigger_label}" >> "$GITHUB_OUTPUT"
 
       - name: Update Nix flake.lock
-        uses: DeterminateSystems/update-flake-lock@834c491b2ece4de0bbd00d85214bb5e83b4da5c6 # v28
+        uses: DeterminateSystems/update-flake-lock@v28
         env:
           commit_msg: 'chore(deps): update nix flake.lock'
           run_url: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

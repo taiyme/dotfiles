@@ -41,6 +41,11 @@
       url = "github:nixos/nixpkgs/fda6b0917a502c8198ef2de613dbad0efa411dca";
     };
 
+    # TODO: nixpkgs 26.05 に gh-actions-lock が無い
+    nixpkgs-gh-actions-lock-v0_5_1 = {
+      url = "github:nixos/nixpkgs/d629eab9bfaa6ea6a36250f1d1f9f97830766431";
+    };
+
     import-tree = {
       url = "github:vic/import-tree";
     };
