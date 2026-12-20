@@ -4,33 +4,33 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build.yaml':
-        - 'actions/checkout@v7.0.0'
-        - 'determinatesystems/determinate-nix-action@v3.21.7'
+        - 'actions/checkout@v7.0.1'
+        - 'determinatesystems/determinate-nix-action@v3.25.0'
     '.github/workflows/lint-actions.yaml':
-        - 'actions/checkout@v7.0.0'
+        - 'actions/checkout@v7.0.1'
         - 'zizmorcore/zizmor-action@v0.9.2'
     '.github/workflows/semantic-pr-title.yaml':
-        - 'amannn/action-semantic-pull-request@v6.1.1'
+        - 'amannn/action-semantic-pull-request@v6.1.4'
     '.github/workflows/status-check.yaml': []
     '.github/workflows/update-flake-lock.yaml':
-        - 'actions/checkout@v7.0.0'
-        - 'actions/create-github-app-token@v3.2.0'
-        - 'determinatesystems/determinate-nix-action@v3.21.7'
+        - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.4.0'
+        - 'determinatesystems/determinate-nix-action@v3.25.0'
         - 'determinatesystems/update-flake-lock@v28'
 dependencies:
-    'actions/checkout@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/create-github-app-token@v3.2.0':
-        ref: 'v3.2.0'
-        commit: 'sha1-bcd2ba49218906704ab6c1aa796996da409d3eb1'
+    'actions/create-github-app-token@v3.4.0':
+        ref: 'v3.4.0'
+        commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         owner_id: 44036562
         repo_id: 642580244
-    'amannn/action-semantic-pull-request@v6.1.1':
-        ref: 'v6.1.1'
-        commit: 'sha1-48f256284bd46cdaab1048c3721360e808335d50'
+    'amannn/action-semantic-pull-request@v6.1.4':
+        ref: 'v6.1.4'
+        commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
     'crazy-max/ghaction-import-gpg@e89d40939c28e39f97cf32126055eeae86ba74ec':
@@ -43,16 +43,16 @@ dependencies:
         commit: 'sha1-6929a9a6d1807689191dcc8bbe62b54d70a32b42'
         owner_id: 957246
         repo_id: 258052107
-    'determinatesystems/determinate-nix-action@v3.21.7':
-        ref: 'v3.21.7'
-        commit: 'sha1-2a0be2498974c2b6327e19780488744384637d88'
+    'determinatesystems/determinate-nix-action@v3.25.0':
+        ref: 'v3.25.0'
+        commit: 'sha1-cd3e3d6d91e9e7ba9b416a3ad5e5ea1fbc2c072f'
         owner_id: 80991770
         repo_id: 983748827
         uses:
-            - 'determinatesystems/nix-installer-action@33c9ab3ef95cd57c164d9d6eb1f9a46338538d41'
-    'determinatesystems/nix-installer-action@33c9ab3ef95cd57c164d9d6eb1f9a46338538d41':
+            - 'determinatesystems/nix-installer-action@c8249a3f7a40404c74628cf4686960563414c544'
+    'determinatesystems/nix-installer-action@c8249a3f7a40404c74628cf4686960563414c544':
         ref: 'main'
-        commit: 'sha1-33c9ab3ef95cd57c164d9d6eb1f9a46338538d41'
+        commit: 'sha1-c8249a3f7a40404c74628cf4686960563414c544'
         owner_id: 80991770
         repo_id: 588678074
     'determinatesystems/update-flake-lock@v28':
